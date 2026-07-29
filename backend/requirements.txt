@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-can
+udsoncan
+can-isotp
+pytest
+pytest-asyncio
+pytest-cov

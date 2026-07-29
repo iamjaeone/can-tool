@@ -1,0 +1,8 @@
+{
+  "name": "can-monitor (backend)",
+  "dockerComposeFile": "../../docker-compose.yml",
+  "service": "backend",
+  "runServices": ["frontend", "backend"],
+  "workspaceFolder": "/backend",
+  "shutdownAction": "none"
+}

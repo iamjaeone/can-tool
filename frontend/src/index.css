@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "pretendard/dist/web/static/pretendard.css";
+
+@theme {
+  --font-sans: 'Pretendard', sans-serif;
+}
+
+:root {
+  --bg: #e9edf3;
+  --card: #ffffff;
+  --card2: #f4f7fb;
+  --card3: #fafbfd;
+  --border: #e6ebf2;
+  --border2: #d9e0ec;
+  --tx: #1f2a37;
+  --tx2: #5c6a7c;
+  --tx3: #94a1b2;
+  --accent: #5b73e8;
+  --accentbg: #eef1fe;
+  --green: #1f9d6b;
+  --greenbg: #e6f6ee;
+  --red: #df4a4f;
+  --redbg: #fcecec;
+  --amber: #cb8910;
+  --amberbg: #fbf2dc;
+}
+
+@keyframes recPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@utility animate-rec-pulse {
+  animation: recPulse 1.1s ease-in-out infinite;
+}
+
+@utility animate-spin-fast {
+  animation: spin .7s linear infinite;
+}
