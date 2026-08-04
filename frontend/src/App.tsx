@@ -27,8 +27,15 @@ function App() {
             <span className="text-[10.5px] text-[var(--tx3)] tracking-[0.04em]">Bus Analyzer &amp; UDS Diagnostics</span>
           </div>
         </div>
-        <div className="flex items-center gap-[6px] px-[11px] py-[5px] rounded-lg bg-[var(--accentbg)] font-mono text-[11px] text-[var(--accent)] font-semibold">
-          {messages.length}<span className="font-medium opacity-75">&nbsp;frames</span>
+        <div className="flex items-center gap-[10px]">
+          {import.meta.env.MODE === 'demo' && (
+            <div className="px-[10px] py-[5px] rounded-lg bg-[var(--amberbg)] text-[11px] text-[var(--amber)] font-bold tracking-[0.03em]">
+              DEMO MODE — 시뮬레이션 데이터
+            </div>
+          )}
+          <div className="flex items-center gap-[6px] px-[11px] py-[5px] rounded-lg bg-[var(--accentbg)] font-mono text-[11px] text-[var(--accent)] font-semibold">
+            {messages.length}<span className="font-medium opacity-75">&nbsp;frames</span>
+          </div>
         </div>
       </header>
 
