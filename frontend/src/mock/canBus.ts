@@ -44,7 +44,14 @@ export function createCanBus() {
     if (backgroundStarted) return
     backgroundStarted = true
     for (const frame of BACKGROUND_FRAMES) {
-      setInterval(() => emit(frame.id, frame.genData(), frame.dlc), frame.periodMs)
+      const scheduleNext = () => {
+        const jitteredPeriod = frame.periodMs * (0.85 + Math.random() * 0.3)
+        setTimeout(() => {
+          emit(frame.id, frame.genData(), frame.dlc)
+          scheduleNext()
+        }, jitteredPeriod)
+      }
+      setTimeout(scheduleNext, Math.random() * frame.periodMs)
     }
   }
 
